@@ -6,15 +6,11 @@ index_top_pic:  // 首页大图
 
 
 ## 导航栏 Head Navbar
-if_nav: true
-
-
 if_menu: true
 ```
 menu:
   #Home: /
   archives: /archives/
-  #categories: /categories/
   #Projects: /projects/
   about: /about/
   
@@ -29,8 +25,6 @@ social_icons:
 ``` 
 
 ## 文章页 Post Page
-toc: true
-
 
 
 ## 关于页 About Page
