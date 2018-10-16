@@ -5,6 +5,14 @@
 ## TOC
 
 ## 评论
+当前支持disqus。
+
+主题配置文件中：
+```
+comments_type: 'disqus'
+disqus: 
+  shortname: 
+```
 
 ## 分享
 
