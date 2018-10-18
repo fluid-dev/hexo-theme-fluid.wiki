@@ -1,47 +1,59 @@
-## 站点信息 Site Infomation
+## 首页 Index Page
+```
+subtitle:
+  enable: true
 
-if_subtitle: true // 是否开启附标题，内容在网站根目录的_config.yml中配置
-
-index_top_pic:  // 首页大图
-
+index_head_img:
+```
 
 ## 导航栏 Head Navbar
-if_menu: true
 ```
 menu:
-  #Home: /
-  archives: /archives/
-  #Projects: /projects/
-  about: /about/
+  enable: true
+  list:
+    archives: /archives/
+    #Projects: /projects/
+    about: /about/
   
-
-if_social_icons: true
-social_icons: 
-  github: 
-  #Facebook: 
-  twitter:
-  telegram:
-  #Weibo: 
-``` 
+social_icons:
+  enable: true
+  list: 
+    github: 
+    twitter:
+    telegram: 
+```
 
 ## 文章页 Post Page
+```
+comments_type: 'disqus'
+disqus: 
+  shortname: ceshi11
+```
 
 
-## 关于页 About Page
+## 归档页 Archive Page
+```
+archive_head_img:
+```
+
+## 关于页 About Page 
 ```
 about:
+  head_img: 
   avatar:
-  name:
+  name: 
   job: 
   introduce: 
-  extension: //更多要写的
+  extension:
 
 about_icons: 
-  #ins: 
   facebook: 
-  weibo: 
-  weixin: 
+  weibo:
+  weixin:
 ```
 
-## 底部信息 footer
-footer: <a href="https://hexo.io/zh-cn/">HEXO</a>
+
+## 底部信息 Footer 
+```
+footer: <b>多喝热水</b>
+```
