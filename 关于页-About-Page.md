@@ -8,15 +8,15 @@ hexo new page about
 主题配置文件
 ```
 about:
+  head_img: 
   avatar:
-  name:
+  name: 
   job: 
   introduce: 
-  extension: //更多要写的
+  extension:
 
-//图标使用  http://www.fontawesome.com.cn/faicons/
 about_icons: 
-  facebook: https://facebook.com
-  weibo: 
-  #weixin: 
+  facebook: 
+  weibo:
+  weixin:
 ```
