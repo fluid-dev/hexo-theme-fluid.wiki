@@ -27,7 +27,7 @@ social_icons:
 ```
 comments_type: 'disqus'
 disqus: 
-  shortname: ceshi11
+  shortname: 
 ```
 
 
