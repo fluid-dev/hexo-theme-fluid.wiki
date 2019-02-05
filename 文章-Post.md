@@ -1,3 +1,7 @@
+## 布局风格
+1. 居中
+2. 左偏移
+
 ## 首页略缩图
 - 文章.md中配置`index_img`
 - 无`index_img`时首页默认为 标题+摘要 格式
@@ -39,9 +43,3 @@ toc:
 ## 评论
 当前支持disqus。
 
-主题配置文件中：
-```yml
-comments_type: 'disqus'
-disqus: 
-  shortname: 
-```
